@@ -1,0 +1,25 @@
+/* Twin Lanterns shell: one centred canvas, deep-indigo room around it. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background:
+    radial-gradient(1100px 620px at 18% -8%, #3a2a6e 0%, rgba(58,42,110,0) 60%),
+    radial-gradient(900px 560px at 88% 108%, #173a5e 0%, rgba(23,58,94,0) 55%),
+    #100c26;
+  font-family: Georgia, "Times New Roman", serif;
+  display: flex; align-items: center; justify-content: center;
+  min-height: 100vh; overflow: hidden;
+}
+#stage { line-height: 0; }
+canvas#game {
+  width: min(1280px, 100vw);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(245,200,107,.22);
+  cursor: pointer;
+  outline: none;
+  background: #171233;
+}
+canvas#game:focus-visible { box-shadow: 0 24px 70px rgba(0,0,0,.55), 0 0 0 3px #f5c86b; }
